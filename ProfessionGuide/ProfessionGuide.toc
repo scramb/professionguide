@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: ProfessionGuide
+## Notes: Leveling routes 1-300 for every WoW Forever profession, with shopping list and trainers.
+## Notes-deDE: Skillrouten 1-300 für alle Berufe in WoW Forever, mit Einkaufsliste und Lehrern.
+## Author: carsc
+## Version: @project-version@
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## OptionalDeps: TradeSkillMaster, Auctionator, TomTom
+## SavedVariables: ProfessionGuideDB
+
+Locale.lua
+Data\Professions.lua
+Data\Crafting.lua
+Data\Gathering.lua
+Data\Recipes.lua
+Engine.lua
+Game.lua
+UI.lua
+Main.lua

@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "description": "Offline tests for the addon: npm install && npm test",
+  "scripts": { "test": "node run.js" },
+  "dependencies": { "fengari": "^0.1.4" }
+}

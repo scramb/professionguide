@@ -1,0 +1,14 @@
+package-as: ProfessionGuide
+
+move-folders:
+  ProfessionGuide/ProfessionGuide: ProfessionGuide
+
+ignore:
+  - README.md
+  - assets
+  - tests
+  - tools
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
